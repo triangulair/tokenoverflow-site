@@ -1,0 +1,2 @@
+markdown>=3.7,<4
+pygments>=2.18,<3
