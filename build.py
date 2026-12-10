@@ -79,7 +79,6 @@ def render_home(notes: list[Note]) -> str:
     return (
         '<section class="intro"><p class="lede">Independent technical showcase by <strong>Jeremy Vital</strong>: '
         "read-only on-chain investigations, crypto anti-fraud, and pragmatic Python tooling. "
-        "Sanitized public releases of reproducible scripts; active monitoring tooling and ongoing collective case files remain private. "
         f'<a href="{LINKEDIN_URL}">LinkedIn</a> · <a href="{GITHUB_URL}">GitHub</a>.</p></section>'
         '<section class="open-source" aria-labelledby="oss-heading"><h2 id="oss-heading">Selected Open-Source</h2>'
         '<ul class="project-list">'
@@ -88,6 +87,12 @@ def render_home(notes: list[Note]) -> str:
         '<span class="project-meta">Python · DuneSQL</span></div>'
         '<p class="project-desc">Public cross-chain trace of the 10.4M USDC Lighter Perps outflow: '
         "87 Ethereum transactions verified directly against public RPCs using a zero-dependency Python script and DuneSQL queries (structured with AI assistance).</p></li>"
+        '<li class="project-item"><div class="project-head">'
+        f'<a class="project-link" href="{GITHUB_URL}/onchain-anomaly-checks">onchain-anomaly-checks</a>'
+        '<span class="project-meta">Python · SQLite</span></div>'
+        '<p class="project-desc">Four deterministic read-only anomaly checks: '
+        "deposit proof verification, ERC-20 outflow spikes, RPC read-state auditing, and deduplicated CISA KEV alert triage, "
+        "built only on the Python standard library and SQLite (structured with AI assistance).</p></li>"
         '<li class="project-item"><div class="project-head">'
         f'<a class="project-link" href="{GITHUB_URL}/spartacus-deflect-multichain-writeup">spartacus-deflect-multichain-writeup</a>'
         '<span class="project-meta">On-Chain · Write-up</span></div>'
