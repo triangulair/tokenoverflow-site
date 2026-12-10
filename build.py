@@ -88,12 +88,6 @@ def render_home(notes: list[Note]) -> str:
         '<p class="project-desc">Public cross-chain trace of the 10.4M USDC Lighter Perps outflow: '
         "87 Ethereum transactions verified directly against public RPCs using a zero-dependency Python script and DuneSQL queries (structured with AI assistance).</p></li>"
         '<li class="project-item"><div class="project-head">'
-        f'<a class="project-link" href="{GITHUB_URL}/onchain-anomaly-checks">onchain-anomaly-checks</a>'
-        '<span class="project-meta">Python · SQLite</span></div>'
-        '<p class="project-desc">Four deterministic read-only anomaly checks: '
-        "deposit proof verification, ERC-20 outflow spikes, RPC read-state auditing, and deduplicated CISA KEV alert triage, "
-        "built only on the Python standard library and SQLite (structured with AI assistance).</p></li>"
-        '<li class="project-item"><div class="project-head">'
         f'<a class="project-link" href="{GITHUB_URL}/spartacus-deflect-multichain-writeup">spartacus-deflect-multichain-writeup</a>'
         '<span class="project-meta">On-Chain · Write-up</span></div>'
         '<p class="project-desc">Anonymized on-chain investigation of treasury flows during the Multichain bridge incident: '
