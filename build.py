@@ -18,8 +18,8 @@ ROOT = Path(__file__).resolve().parent
 DIST_DIR = ROOT / "dist"
 SITE_URL = "https://tokenoverflow.xyz"
 SITE_TITLE = "tokenoverflow"
-HOME_TITLE = "Jeremy Vital | Anti-Fraud, Risk & Python/SQL Tooling"
-SITE_DESC = "Anti-fraud, payment and crypto risk operations: deterministic verification rules, public RPC reconciliation, and Python/SQL tooling."
+HOME_TITLE = "Jeremy Vital | Anti-Fraud, Crypto Operations & Python/SQL Tooling"
+SITE_DESC = "Anti-fraud and crypto operations: deterministic verification rules, public RPC reconciliation, and Python/SQL tooling."
 GITHUB_URL = "https://github.com/triangulair"
 LINKEDIN_URL = "https://www.linkedin.com/in/jeremy-vital-dev/"
 SLUG_RE = re.compile(r"^[a-z0-9][a-z0-9-]*$")
@@ -79,7 +79,7 @@ def render_home(notes: list[Note]) -> str:
     )
     return (
         '<section class="intro"><h1 class="home-title">Jeremy Vital</h1>'
-        '<p class="lede">Anti-fraud, payment and crypto risk operations: deterministic verification rules, '
+        '<p class="lede">Anti-fraud and crypto operations: deterministic verification rules, '
         'public RPC reconciliation, and Python/SQL tooling. Backed by 3 years of full-stack B2B SaaS development '
         '(Python, SQL, JavaScript, React, Stripe 3D Secure).</p></section>'
         '<section class="open-source" aria-labelledby="oss-heading"><h2 id="oss-heading">Selected Open-Source</h2>'
