@@ -18,7 +18,8 @@ ROOT = Path(__file__).resolve().parent
 DIST_DIR = ROOT / "dist"
 SITE_URL = "https://tokenoverflow.xyz"
 SITE_TITLE = "tokenoverflow"
-SITE_DESC = "Jeremy Vital: security tooling, read-only on-chain investigations, and pragmatic Python automation."
+HOME_TITLE = "Jeremy Vital | Anti-Fraud, Risk & Python/SQL Tooling"
+SITE_DESC = "Anti-fraud, payment and crypto risk operations: deterministic verification rules, public RPC reconciliation, and Python/SQL tooling."
 GITHUB_URL = "https://github.com/triangulair"
 LINKEDIN_URL = "https://www.linkedin.com/in/jeremy-vital-dev/"
 SLUG_RE = re.compile(r"^[a-z0-9][a-z0-9-]*$")
@@ -77,21 +78,22 @@ def render_home(notes: list[Note]) -> str:
         else ""
     )
     return (
-        '<section class="intro"><p class="lede">Independent technical showcase by <strong>Jeremy Vital</strong>: '
-        "read-only on-chain investigations, crypto anti-fraud, and pragmatic Python tooling. "
-        f'<a href="{LINKEDIN_URL}">LinkedIn</a> · <a href="{GITHUB_URL}">GitHub</a>.</p></section>'
+        '<section class="intro"><h1 class="home-title">Jeremy Vital</h1>'
+        '<p class="lede">Anti-fraud, payment and crypto risk operations: deterministic verification rules, '
+        'public RPC reconciliation, and Python/SQL tooling. Backed by 3 years of full-stack B2B SaaS development '
+        '(Python, SQL, JavaScript, React, Stripe 3D Secure).</p></section>'
         '<section class="open-source" aria-labelledby="oss-heading"><h2 id="oss-heading">Selected Open-Source</h2>'
         '<ul class="project-list">'
         '<li class="project-item"><div class="project-head">'
+        f'<a class="project-link" href="{GITHUB_URL}/onchain-anomaly-checks">onchain-anomaly-checks</a>'
+        '<span class="project-meta">Python · SQLite</span></div>'
+        '<p class="project-desc">Deterministic Python stdlib and SQLite rules for deposit proof verification, '
+        "ERC-20 outflow anomaly detection, public JSON-RPC read-state auditing, and deduplicated security alert triage.</p></li>"
+        '<li class="project-item"><div class="project-head">'
         f'<a class="project-link" href="{GITHUB_URL}/Lighter-nov-2026-trace">Lighter-nov-2026-trace</a>'
         '<span class="project-meta">Python · DuneSQL</span></div>'
-        '<p class="project-desc">Public cross-chain trace of the 10.4M USDC Lighter Perps outflow: '
-        "87 Ethereum transactions verified directly against public RPCs using a zero-dependency Python script and DuneSQL queries (structured with AI assistance).</p></li>"
-        '<li class="project-item"><div class="project-head">'
-        f'<a class="project-link" href="{GITHUB_URL}/spartacus-deflect-multichain-writeup">spartacus-deflect-multichain-writeup</a>'
-        '<span class="project-meta">On-Chain · Write-up</span></div>'
-        '<p class="project-desc">Anonymized on-chain investigation of treasury flows during the Multichain bridge incident: '
-        "Etherscan and DeBank reconciliation, off-UI liquidity tracing, and smart contract analysis.</p></li>"
+        '<p class="project-desc">Reproducible on-chain reconciliation of the 10.4M USDC Lighter Perps outflow: '
+        "87 Ethereum transactions verified directly against public RPCs using a zero-dependency Python script and DuneSQL queries.</p></li>"
         '</ul></section>'
         f"{notes_section}"
     )
@@ -163,11 +165,11 @@ def main() -> None:
     )
     has_notes = bool(notes)
     if DIST_DIR.exists():
-        if DIST_DIR.resolve() != (ROOT / "dist").resolve():
-            raise RuntimeError("Refusing to remove unexpected dist path")
+        if DIST_DIR.is_symlink():
+            raise RuntimeError("Refusing to remove symlink dist path")
         shutil.rmtree(DIST_DIR)
     DIST_DIR.mkdir(parents=True)
-    (DIST_DIR / "index.html").write_text(render_page(tmpl, SITE_TITLE, SITE_DESC, "/", "page-home", render_home(notes), has_notes), encoding="utf-8")
+    (DIST_DIR / "index.html").write_text(render_page(tmpl, HOME_TITLE, SITE_DESC, "/", "page-home", render_home(notes), has_notes), encoding="utf-8")
     for idx, note in enumerate(notes):
         out = DIST_DIR / "notes" / note.slug
         out.mkdir(parents=True, exist_ok=True)
@@ -179,6 +181,8 @@ def main() -> None:
     if has_notes:
         (DIST_DIR / "feed.xml").write_text(render_feed(notes), encoding="utf-8")
     shutil.copy2(ROOT / "static" / "style.css", DIST_DIR / "style.css")
+    if (ROOT / "static" / "og-card-v2.png").is_file():
+        shutil.copy2(ROOT / "static" / "og-card-v2.png", DIST_DIR / "og-card-v2.png")
     if (ROOT / "CNAME").is_file():
         shutil.copy2(ROOT / "CNAME", DIST_DIR / "CNAME")
     print(f"Built {len(notes)} notes into {DIST_DIR}")
