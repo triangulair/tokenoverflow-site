@@ -5,18 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>$page_title</title>
 <meta name="description" content="$meta_description">
-<meta property="og:type" content="$og_type">
+<meta property="og:type" content="website">
 <meta property="og:site_name" content="tokenoverflow">
 <meta property="og:title" content="$page_title">
 <meta property="og:description" content="$meta_description">
 <meta property="og:url" content="$canonical_url">
-<meta property="og:image" content="https://tokenoverflow.xyz/og-card-v2.png">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://tokenoverflow.xyz/og-card-v2.png">
+<meta name="twitter:card" content="summary">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#e9edf1" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0b1016" media="(prefers-color-scheme: dark)">
-<link rel="canonical" href="$canonical_url">$feed_head
+<link rel="canonical" href="$canonical_url">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='2' fill='%23162231'/%3E%3Crect x='3' y='10' width='10' height='2' fill='%23a8351c'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="/style.css">
 </head>
@@ -26,8 +24,8 @@
   <div class="masthead-inner">
     <a class="brand" href="/">tokenoverflow</a>
     <nav class="site-nav" aria-label="Primary">
-      ${nav_notes}<a href="https://github.com/triangulair">GitHub</a>
-      <a href="https://www.linkedin.com/in/jeremy-vital-dev/">LinkedIn</a>$nav_rss
+      <a href="$github_url">GitHub</a>
+      <a href="$linkedin_url">LinkedIn</a>
     </nav>
   </div>
 </header>
@@ -38,8 +36,8 @@ $main_content
   <div class="footer-inner">
     <span>Jeremy Vital</span>
     <a href="mailto:jeremy@tokenoverflow.xyz">jeremy@tokenoverflow.xyz</a>
-    <a href="https://www.linkedin.com/in/jeremy-vital-dev/">LinkedIn</a>
-    <a href="https://github.com/triangulair">@triangulair</a>$footer_rss
+    <a href="$linkedin_url">LinkedIn</a>
+    <a href="$github_url">@triangulair</a>
   </div>
 </footer>
 </body>
