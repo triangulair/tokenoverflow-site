@@ -12,10 +12,10 @@ ROOT = Path(__file__).resolve().parent
 DIST_DIR = ROOT / "dist"
 SITE_URL = "https://tokenoverflow.xyz"
 SITE_TITLE = "tokenoverflow"
-HOME_TITLE = "Jeremy Vital | Anti-Fraud, Crypto Operations & Technical Support (Python / SQL)"
+HOME_TITLE = "Jeremy Vital | Anti-Fraud & Crypto Operations (Python / SQL)"
 SITE_DESC = (
-    "Anti-fraud controls, crypto operations, and L2/L3 technical & API support. "
-    "Python, SQL, Stripe 3D Secure. Based in France; open to Switzerland and EU remote (FR/EN)."
+    "Anti-fraud controls, on-chain reconciliation, and crypto operations. "
+    "Python, SQL, Stripe 3D Secure. Based in France (FR/EN)."
 )
 GITHUB_URL = "https://github.com/triangulair"
 LINKEDIN_URL = "https://www.linkedin.com/in/jeremy-vital-dev/"
@@ -24,11 +24,10 @@ LINKEDIN_URL = "https://www.linkedin.com/in/jeremy-vital-dev/"
 def render_home() -> str:
     return (
         '<section class="intro"><h1 class="home-title">Jeremy Vital</h1>'
-        '<p class="lede">Anti-fraud controls, crypto operations, and L2/L3 technical and API support, '
+        '<p class="lede">Anti-fraud controls, on-chain reconciliation, and crypto operations, '
         "backed by 3 years as a permanent full-stack developer at SKU Science "
         "(2018 to 2021: Python, SQL, React, Stripe 3D Secure, Selenium) and DeFi security and launch operations "
-        "at Ledgity (2023) and Velodrome (2022). Based in France, available in English and French across "
-        "European remote roles and French-speaking Switzerland.</p></section>"
+        "at Ledgity (2023) and Velodrome (2022). Based in France, working in French and English.</p></section>"
         '<section class="open-source" aria-labelledby="oss-heading"><h2 id="oss-heading">Selected Open-Source</h2>'
         '<ul class="project-list">'
         '<li class="project-item"><div class="project-head">'
