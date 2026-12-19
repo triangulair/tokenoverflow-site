@@ -4,7 +4,7 @@ Source repository for [**tokenoverflow.xyz**](https://tokenoverflow.xyz), a stat
 
 ## Architecture
 
-- `build.py`: emits `dist/index.html`, `dist/404.html`, `dist/style.css`, and `dist/CNAME`.
+- `build.py`: emits `dist/index.html`, `dist/multichain-claim-evidence/index.html`, `dist/404.html`, `dist/style.css`, and `dist/CNAME`.
 - `templates/base.html` and `static/style.css`: single-column layout with native light/dark CSS and zero client-side JavaScript.
 - `.github/workflows/deploy.yml`: builds `dist/` and deploys via GitHub Pages on push to `main`.
 
