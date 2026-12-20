@@ -30,12 +30,13 @@ def render_home() -> str:
     return (
         '<section class="intro"><h1 class="home-title">Jeremy Vital</h1>'
         '<p class="lede">I combine crypto anti-fraud and technical operations with Python and SQL '
-        "automation and coding-agent workflows. In DeFi, I built a deposit anti-fraud workflow at "
-        "Ledgity and supervised a 10-person operations team across veDAO and Velodrome. "
-        "Earlier, I spent three years as a full-stack developer at SKU Science building "
-        "Python and SQL back-ends, REST APIs, and Stripe 3D Secure payments. Since July 2025, I "
-        "also run multi-agent coding workflows with Python pre-execution guards and local "
-        "TypeScript/SQLite tools. Based in France, working in English and French.</p></section>"
+        "automation and coding-agent workflows. In DeFi, I built a deposit anti-fraud workflow and "
+        "supervised the technical support team at Ledgity. Earlier, I supervised a 10-person "
+        "operations team and coordinated between external security auditors and developers across "
+        "veDAO and Velodrome. Before that, I spent three years as a full-stack developer at "
+        "SKU Science building Python and SQL back-ends, REST APIs, and Stripe 3D Secure payments. "
+        "Since July 2025, I also run multi-agent coding workflows with Python pre-execution guards "
+        "and local TypeScript/SQLite tools. Based in France, working in English and French.</p></section>"
         '<section class="open-source" aria-labelledby="oss-heading"><h2 id="oss-heading">Open-Source Tools</h2>'
         '<ul class="project-list">'
         '<li class="project-item"><div class="project-head">'
