@@ -12,10 +12,10 @@ ROOT = Path(__file__).resolve().parent
 DIST_DIR = ROOT / "dist"
 SITE_URL = "https://tokenoverflow.xyz"
 SITE_TITLE = "tokenoverflow"
-HOME_TITLE = "Jeremy Vital | Crypto & Payment Risk Operations, Technical Support"
+HOME_TITLE = "Jeremy Vital | Crypto Anti-Fraud, Python/SQL Tooling & AI Agent Workflows"
 SITE_DESC = (
-    "Crypto and payment risk operations, technical support, and Python/SQL tools. "
-    "Based in France (English and French)."
+    "Crypto anti-fraud and technical operations, Python and SQL automation, "
+    "and coding-agent workflows. Based in France (English and French)."
 )
 MULTICHAIN_TITLE = "multichain-claim-evidence | Design & Verification Overview"
 MULTICHAIN_DESC = (
@@ -29,12 +29,13 @@ LINKEDIN_URL = "https://www.linkedin.com/in/jeremy-vital-dev/"
 def render_home() -> str:
     return (
         '<section class="intro"><h1 class="home-title">Jeremy Vital</h1>'
-        '<p class="lede">I work in crypto and payment risk operations and technical support, '
-        "and I build Python and SQL tools. In DeFi, I built a deposit anti-fraud workflow at "
-        "Ledgity and led a 10-person operations and support team across veDAO and Velodrome. "
-        "Before that, I spent three years as a full-stack developer at SKU Science building "
-        "Python and SQL back-ends, REST APIs, and integrating Stripe 3D Secure. Based in France, "
-        "working in English and French.</p></section>"
+        '<p class="lede">I combine crypto anti-fraud and technical operations with Python and SQL '
+        "automation and coding-agent workflows. In DeFi, I built a deposit anti-fraud workflow at "
+        "Ledgity and supervised a 10-person operations team across veDAO and Velodrome. "
+        "Earlier, I spent three years as a full-stack developer at SKU Science building "
+        "Python and SQL back-ends, REST APIs, and Stripe 3D Secure payments. Since July 2025, I "
+        "also run multi-agent coding workflows with Python pre-execution guards and local "
+        "TypeScript/SQLite tools. Based in France, working in English and French.</p></section>"
         '<section class="open-source" aria-labelledby="oss-heading"><h2 id="oss-heading">Open-Source Tools</h2>'
         '<ul class="project-list">'
         '<li class="project-item"><div class="project-head">'
